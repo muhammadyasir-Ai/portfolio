@@ -1,4 +1,4 @@
-# portfolio
+# Portfolio
 # Muhammad Yasir – AI & Data Science Portfolio
 
 Live site: https://muhammadyasir-ai.github.io/portfolio/
