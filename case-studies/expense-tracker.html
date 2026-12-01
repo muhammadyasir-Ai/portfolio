@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fast Expense Tracker (FastMCP) | Case Study</title>
+<meta name="description" content="A personal expense tracker that is also available to AI assistants through FastMCP.">
+<style>
+:root{--navy:#102a56;--blue:#2f6fed;--ink:#0b1220;--muted:#34445e;--line:#dfe6f3;--sky:#eaf2ff;--bg:#f7f9fd}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+.back{display:inline-block;color:var(--blue);text-decoration:none;font-weight:700;margin-bottom:18px}
+header{background:white;border:1px solid var(--line);border-radius:18px;padding:28px 28px 22px;margin-bottom:22px}
+h1{color:var(--navy);font-size:32px;margin:0 0 8px;line-height:1.2}
+.tagline{color:var(--muted);font-size:17px;margin:0}
+section{background:white;border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:18px}
+h2{color:var(--navy);font-size:22px;margin:0 0 12px}
+h3{color:var(--navy);font-size:17px;margin:14px 0 6px}
+p{margin:8px 0;color:var(--ink)}
+ul{margin:6px 0 0 20px;padding:0} li{margin:5px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{background:var(--sky);color:var(--navy);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin-top:10px}
+.box{flex:1 1 160px;background:var(--sky);border:1px solid #c9dbfb;border-radius:12px;padding:12px 14px}
+.box b{display:block;color:var(--navy);font-size:15px}
+.box span{color:var(--muted);font-size:14px}
+.arrow{align-self:center;color:var(--blue);font-weight:700;font-size:20px}
+.chal{border-left:4px solid var(--blue);background:var(--bg);border-radius:10px;padding:12px 16px;margin:10px 0}
+.chal b{color:var(--navy)}
+.shots{display:grid;grid-template-columns:1fr;gap:14px;margin-top:10px}
+.shots img{width:100%;border:1px solid var(--line);border-radius:12px;display:block}
+.shots figcaption{color:var(--muted);font-size:14px;margin-top:4px}
+.note{color:var(--muted);font-size:14px;background:var(--bg);border-radius:10px;padding:10px 14px}
+.links a{display:inline-block;margin:6px 10px 0 0;background:var(--blue);color:white;text-decoration:none;font-weight:700;border-radius:10px;padding:10px 16px}
+.links a.ghost{background:white;color:var(--navy);border:1px solid var(--line)}
+@media (max-width:600px){h1{font-size:26px}section,header{padding:20px}}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../index.html#projects">← Back to portfolio</a>
+<header><h1>Fast Expense Tracker (FastMCP)</h1><p class="tagline">A personal expense tracker that is also available to AI assistants through FastMCP.</p></header>
+
+<section><h2>1. Project Overview</h2>
+<h3>Project kya hai?</h3><p>A personal expense tracker built with Python. You log daily spending, organize it by category, set monthly budgets and see where money goes. The same data is available to AI assistants through a FastMCP server.</p>
+<h3>Kis problem ko solve karta hai?</h3><p>Daily expenses are easy to forget, and checking spending needs manual work. Asking an AI assistant in plain language is faster, but it needs safe access to the data.</p>
+<h3>Iska purpose kya hai?</h3><p>To build a practical tool for everyday use and to learn how to expose app functions as MCP tools with a human approval step.</p>
+</section>
+
+<section><h2>2. Technologies Used</h2><div class="chips"><span class="chip">Python</span><span class="chip">FastMCP (Model Context Protocol)</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">pandas</span><span class="chip">Chart.js</span><span class="chip">LangGraph (interrupt)</span></div></section>
+
+<section><h2>3. Key Features</h2><ul><li>Add, edit, search and delete expenses</li><li>Custom categories and subcategories</li><li>Monthly budgets with budget vs. spending</li><li>Insights: category spending, monthly trend and report</li><li>Streamlit dashboard for daily use</li><li>Standalone HTML dashboard with charts</li><li>CSV export</li><li>AI assistant access through MCP tools</li><li>Human approval for important operations</li></ul></section>
+
+<section><h2>4. Architecture</h2><div class="flow"><div class="box"><b>Streamlit App</b><span>Daily entry and dashboard</span></div><div class="arrow">→</div><div class="box"><b>AI Assistant</b><span>Claude Desktop or any MCP client</span></div><div class="arrow">→</div><div class="box"><b>FastMCP Server</b><span>Expense tools (main.py)</span></div><div class="arrow">→</div><div class="box"><b>SQLite</b><span>expenses.db, local data</span></div></div></section>
+
+<section><h2>5. Screenshots</h2><p class="note">Is project ke screenshots abhi add nahi hue hain.</p></section>
+
+<section><h2>6. Challenges &amp; Solutions</h2><div class="chal"><b>1. MCP server development</b><br>Converted expense management functionality into MCP tools using FastMCP.</div><div class="chal"><b>2. AI assistant integration</b><br>Connected expense management tools with AI assistants through MCP.</div><div class="chal"><b>3. Expense tool execution</b><br>Implemented operations for adding, listing, searching, editing and deleting expenses.</div><div class="chal"><b>4. Human-in-the-loop confirmation</b><br>Integrated LangGraph interrupt() and Command(resume=...) to require user approval for important operations.</div><div class="chal"><b>5. SQLite data persistence</b><br>Used SQLite to store expenses and preserve records locally.</div><div class="chal"><b>6. Approval workflow testing</b><br>Tested approval and rejection flows to ensure rejected expense operations were not saved.</div></section>
+
+<section><h2>7. Project Links</h2><div class="links"><a class="" href="https://github.com/muhammadyasir-Ai/Fastmcp_expense_tracker" target="_blank" rel="noopener">GitHub Repository ↗</a></div></section>
+</div></body></html>
