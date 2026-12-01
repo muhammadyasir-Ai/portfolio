@@ -38,9 +38,9 @@ ul{margin:6px 0 0 20px;padding:0} li{margin:5px 0}
 <header><h1>AI Video Studio</h1><p class="tagline">Type a topic and get a finished video: script, images, voiceover, subtitles and clips.</p></header>
 
 <section><h2>1. Project Overview</h2>
-<h3>Project kya hai?</h3><p>An AI-powered video studio built with Python. You type a topic, and it writes a script, creates scene images, records a voiceover, adds subtitles, generates animated clips and joins everything into one final video. A Streamlit dashboard runs and monitors each step.</p>
-<h3>Kis problem ko solve karta hai?</h3><p>Making a short explainer video by hand needs script writing, images, narration, subtitles and editing. This project automates the whole pipeline.</p>
-<h3>Iska purpose kya hai?</h3><p>To build an end-to-end content pipeline that runs with free and open tools, and to learn how to combine several AI models.</p>
+<h3>What is the project?</h3><p>An AI-powered video studio built with Python. You type a topic, and it writes a script, creates scene images, records a voiceover, adds subtitles, generates animated clips and joins everything into one final video. A Streamlit dashboard runs and monitors each step.</p>
+<h3>What problem does it solve?</h3><p>Making a short explainer video by hand needs script writing, images, narration, subtitles and editing. This project automates the whole pipeline.</p>
+<h3>What is its purpose?</h3><p>To build an end-to-end content pipeline that runs with free and open tools, and to learn how to combine several AI models.</p>
 </section>
 
 <section><h2>2. Technologies Used</h2><div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">Cloudflare Workers AI (gpt-oss-20b, flux-1-schnell)</span><span class="chip">Piper TTS</span><span class="chip">faster-whisper</span><span class="chip">Wan 2.2 (Gradio, Hugging Face)</span><span class="chip">FFmpeg</span></div></section>
@@ -49,7 +49,7 @@ ul{margin:6px 0 0 20px;padding:0} li{margin:5px 0}
 
 <section><h2>4. Architecture</h2><div class="flow"><div class="box"><b>Script</b><span>AI writes title, scenes and narration</span></div><div class="arrow">→</div><div class="box"><b>Images</b><span>One image per scene</span></div><div class="arrow">→</div><div class="box"><b>Voiceover</b><span>Piper TTS, offline</span></div><div class="arrow">→</div><div class="box"><b>Subtitles</b><span>faster-whisper (Whisper)</span></div><div class="arrow">→</div><div class="box"><b>Clips</b><span>Wan 2.2 animates each image</span></div><div class="arrow">→</div><div class="box"><b>Final video</b><span>FFmpeg joins everything</span></div></div></section>
 
-<section><h2>5. Screenshots</h2><p class="note">Is project ke screenshots abhi add nahi hue hain.</p></section>
+<section><h2>5. Screenshots</h2><p class="note">Screenshots for this project have not been added yet.</p></section>
 
 <section><h2>6. Challenges &amp; Solutions</h2><div class="chal"><b>1. Free AI video generation limits</b><br>Faced Hugging Face ZeroGPU usage limits while generating videos with Wan 2.2. Organized the pipeline to preserve generated assets and avoid unnecessary regeneration.</div><div class="chal"><b>2. Audio and video synchronization</b><br>Faced mismatched narration and video durations. Implemented scene-level audio files and timing calculations.</div><div class="chal"><b>3. Scene-based video assembly</b><br>Used FFmpeg to assemble individual scene clips according to calculated durations.</div><div class="chal"><b>4. Offline voice generation</b><br>Integrated Piper TTS with the en_US-lessac-medium voice model for offline narration.</div><div class="chal"><b>5. Automatic subtitle generation</b><br>Integrated faster-whisper using CPU int8 to generate subtitles from narration.</div><div class="chal"><b>6. Final video timing</b><br>Implemented scene_timing.json and per-scene WAV files, achieving a final video duration of 36.875 seconds against 36.871 seconds of narration.</div></section>
 

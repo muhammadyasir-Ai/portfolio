@@ -38,9 +38,9 @@ ul{margin:6px 0 0 20px;padding:0} li{margin:5px 0}
 <header><h1>Fast Expense Tracker (FastMCP)</h1><p class="tagline">A personal expense tracker that is also available to AI assistants through FastMCP.</p></header>
 
 <section><h2>1. Project Overview</h2>
-<h3>Project kya hai?</h3><p>A personal expense tracker built with Python. You log daily spending, organize it by category, set monthly budgets and see where money goes. The same data is available to AI assistants through a FastMCP server.</p>
-<h3>Kis problem ko solve karta hai?</h3><p>Daily expenses are easy to forget, and checking spending needs manual work. Asking an AI assistant in plain language is faster, but it needs safe access to the data.</p>
-<h3>Iska purpose kya hai?</h3><p>To build a practical tool for everyday use and to learn how to expose app functions as MCP tools with a human approval step.</p>
+<h3>What is the project?</h3><p>A personal expense tracker built with Python. You log daily spending, organize it by category, set monthly budgets and see where money goes. The same data is available to AI assistants through a FastMCP server.</p>
+<h3>What problem does it solve?</h3><p>Daily expenses are easy to forget, and checking spending needs manual work. Asking an AI assistant in plain language is faster, but it needs safe access to the data.</p>
+<h3>What is its purpose?</h3><p>To build a practical tool for everyday use and to learn how to expose app functions as MCP tools with a human approval step.</p>
 </section>
 
 <section><h2>2. Technologies Used</h2><div class="chips"><span class="chip">Python</span><span class="chip">FastMCP (Model Context Protocol)</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">pandas</span><span class="chip">Chart.js</span><span class="chip">LangGraph (interrupt)</span></div></section>
@@ -49,7 +49,7 @@ ul{margin:6px 0 0 20px;padding:0} li{margin:5px 0}
 
 <section><h2>4. Architecture</h2><div class="flow"><div class="box"><b>Streamlit App</b><span>Daily entry and dashboard</span></div><div class="arrow">→</div><div class="box"><b>AI Assistant</b><span>Claude Desktop or any MCP client</span></div><div class="arrow">→</div><div class="box"><b>FastMCP Server</b><span>Expense tools (main.py)</span></div><div class="arrow">→</div><div class="box"><b>SQLite</b><span>expenses.db, local data</span></div></div></section>
 
-<section><h2>5. Screenshots</h2><p class="note">Is project ke screenshots abhi add nahi hue hain.</p></section>
+<section><h2>5. Screenshots</h2><p class="note">Screenshots for this project have not been added yet.</p></section>
 
 <section><h2>6. Challenges &amp; Solutions</h2><div class="chal"><b>1. MCP server development</b><br>Converted expense management functionality into MCP tools using FastMCP.</div><div class="chal"><b>2. AI assistant integration</b><br>Connected expense management tools with AI assistants through MCP.</div><div class="chal"><b>3. Expense tool execution</b><br>Implemented operations for adding, listing, searching, editing and deleting expenses.</div><div class="chal"><b>4. Human-in-the-loop confirmation</b><br>Integrated LangGraph interrupt() and Command(resume=...) to require user approval for important operations.</div><div class="chal"><b>5. SQLite data persistence</b><br>Used SQLite to store expenses and preserve records locally.</div><div class="chal"><b>6. Approval workflow testing</b><br>Tested approval and rejection flows to ensure rejected expense operations were not saved.</div></section>
 
