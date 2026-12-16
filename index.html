@@ -72,7 +72,9 @@
     .soft-section { background: var(--soft); }
     .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
     .skill-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 22px; transition: transform .25s, box-shadow .25s; }
-    .skill-card:hover, .project-card:hover, .cert-logo{background:#fff !important;border:1px solid #e3e9f5;display:flex;align-items:center;justify-content:center;width:auto !important;min-width:44px;height:36px;padding:0 8px;border-radius:10px}
+    .skill-card:hover, .project-card:hover, .cert-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+    .cert-logo{background:#fff !important;border:1px solid #e3e9f5;display:flex;align-items:center;justify-content:center;width:auto !important;min-width:44px;height:36px;padding:0 8px;border-radius:10px}
+    .cert-logo img{display:block;height:24px !important;width:auto}
     .cert-logo img{display:block;height:24px !important;width:auto}
     .cert-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
     .skill-icon { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; color: var(--blue); background: var(--sky); font-weight: 900; margin-bottom: 14px; }
